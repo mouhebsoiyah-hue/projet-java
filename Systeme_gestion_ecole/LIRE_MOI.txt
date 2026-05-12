@@ -1,0 +1,30 @@
+=========================================================
+  PROJET JAVA – SYSTÈME DE GESTION D'ÉCOLE
+=========================================================
+
+=== ÉTAPE 1 : Base de données ===
+Ouvrez MySQL et exécutez :
+  source chemin/vers/ecole_db.sql
+
+=== ÉTAPE 2 : Configuration ===
+Éditez conf.properties et mettez votre mot de passe MySQL :
+  jdbc.password=VotreMotDePasse
+
+=== ÉTAPE 3 : Télécharger le driver MySQL ===
+Téléchargez : mysql-connector-j-8.0.33.jar
+(disponible sur https://dev.mysql.com/downloads/connector/j/)
+Placez-le dans le dossier du projet.
+
+=== ÉTAPE 4 : Compiler ===
+  javac -encoding UTF-8 -d bin -cp mysql-connector-j-8.0.33.jar $(find src -name "*.java")
+
+=== ÉTAPE 5 : Lancer ===
+  java -cp "bin:mysql-connector-j-8.0.33.jar:." ecole.Main
+  (Windows) : java -cp "bin;mysql-connector-j-8.0.33.jar;." ecole.Main
+
+=== Comptes de test ===
+  Admin     : admin / admin123
+  Enseignant: prof1 / prof123
+  Étudiant  : etu1  / etu123
+
+=========================================================
